@@ -73,6 +73,8 @@ export default [
       copy({
         targets: [
             { src: "src/assets/fonts", dest: "dist/assets" },
+            // Sources of the Tailwind 4 entry, compiled by the site itself
+            { src: ["src/styles/base.css", "src/styles/tailwind4.css"], dest: "dist/styles" },
             { src: "src/images/*.png", dest: "dist/images" },
             { src: "src/images/*.jpg", dest: "dist/images" },
             { src: "src/images/*.jpeg", dest: "dist/images" },

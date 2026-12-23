@@ -42,8 +42,8 @@ const FormGroup = (props: FormGroupProps) => {
           </label>
           {enableGlow ? (
           <div className="relative w-full group">
-            <div className={`absolute -inset-px bg-[linear-gradient(30deg,var(--tw-gradient-stops))] ${gradientColors} rounded-lg blur-sm opacity-70 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-gradient-move`}></div>
-            <div className={`relative w-full p-[1px] bg-[linear-gradient(30deg,var(--tw-gradient-stops))] ${gradientColors} rounded-lg animate-gradient-move`}>
+            <div className={`absolute -inset-px lameduse-gradient-30 ${gradientColors} rounded-lg blur-[4px] opacity-70 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-gradient-move`}></div>
+            <div className={`relative w-full p-[1px] lameduse-gradient-30 ${gradientColors} rounded-lg animate-gradient-move`}>
               <input
                 type="text"
                 value={value}

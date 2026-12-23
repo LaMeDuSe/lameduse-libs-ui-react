@@ -26,7 +26,7 @@ const ContactCard = (props: ContactCardProps) => {
   
   return (
     <div className="p-4 lg:w-1/2 w-full">
-      <div className="flex border-2 rounded-lg border-gray-200 border-opacity-50 p-8 sm:flex-row flex-col">
+      <div className="flex border-2 rounded-lg border-gray-200/50 p-8 sm:flex-row flex-col">
         <div className="w-16 h-16 sm:mr-8 sm:mb-0 mb-4 inline-flex items-center justify-center rounded-full bg-lameduse-primary/20 text-lameduse-primary flex-shrink-0">
           <props.Icon className="w-10 h-10" />
         </div>

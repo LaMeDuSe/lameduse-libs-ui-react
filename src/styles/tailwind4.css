@@ -1,0 +1,47 @@
+/*
+ * Entry for sites on Tailwind 4, to import after "tailwindcss".
+ * Sites on Tailwind 3 import styles.css, which is already compiled.
+ */
+@import "./base.css";
+
+/* Generates the classes used by the components */
+@source "../bundle.esm.js";
+
+@theme {
+    --color-lameduse-primary: #1B1464;
+    --color-lameduse-secondary: #0080E2;
+    --color-lameduse-tertiary: #01B4B6;
+    --color-lameduse-red: #FF0000;
+    --color-lameduse-white: #FFFFFF;
+    --color-lameduse-black: #000000;
+    --background-image-lameduse-gradiant-1: linear-gradient(to top right, #1B1464, #0080E2);
+    --background-image-lameduse-gradiant-2: linear-gradient(to top right, #0080E2, #01B4B6);
+}
+
+/* Tailwind 3 defaults that Tailwind 4 changed and that the components rely on */
+@layer base {
+    *, ::after, ::before, ::backdrop, ::file-selector-button {
+        border-color: var(--color-gray-200, currentcolor);
+    }
+    input::placeholder, textarea::placeholder {
+        color: var(--color-gray-400);
+    }
+    button:not(:disabled), [role="button"]:not(:disabled) {
+        cursor: pointer;
+    }
+}
+
+/* Same colour mixing as Tailwind 3 (sRGB, not OKLab) */
+@utility bg-gradient-to-t { --tw-gradient-position: to top; }
+@utility bg-gradient-to-tr { --tw-gradient-position: to top right; }
+@utility bg-gradient-to-r { --tw-gradient-position: to right; }
+@utility bg-gradient-to-br { --tw-gradient-position: to bottom right; }
+@utility bg-gradient-to-b { --tw-gradient-position: to bottom; }
+@utility bg-gradient-to-bl { --tw-gradient-position: to bottom left; }
+@utility bg-gradient-to-l { --tw-gradient-position: to left; }
+@utility bg-gradient-to-tl { --tw-gradient-position: to top left; }
+
+@utility lameduse-gradient-30 {
+    --tw-gradient-position: 30deg;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+}

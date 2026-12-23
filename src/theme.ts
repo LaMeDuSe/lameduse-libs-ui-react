@@ -77,16 +77,16 @@ export const lameduseIconColorClasses: Record<LameduseIconColor, string> = {
 
 export const lameduseButtonColorHoverClasses: Record<LameduseColor, Record<LameduseButtonStyle, string>> = {
   "primary": {
-    "solid": "transition duration-100 hover:bg-opacity-80",
-    "outline": "transition duration-100 hover:border-opacity-70 hover:text-opacity-70",
+    "solid": "transition duration-100 hover:bg-lameduse-primary/80",
+    "outline": "transition duration-100 hover:border-lameduse-primary/70 hover:text-lameduse-primary/70",
   },
   "secondary": {
-    "solid": "transition duration-100 hover:bg-opacity-80",
-    "outline": "transition duration-100 hover:border-opacity-70 hover:text-opacity-70",
+    "solid": "transition duration-100 hover:bg-lameduse-secondary/80",
+    "outline": "transition duration-100 hover:border-lameduse-secondary/70 hover:text-lameduse-secondary/70",
   },
   "tertiary": {
-    "solid": "transition duration-100 hover:bg-opacity-80",
-    "outline": "transition duration-100 hover:border-opacity-70 hover:text-opacity-70",
+    "solid": "transition duration-100 hover:bg-lameduse-tertiary/80",
+    "outline": "transition duration-100 hover:border-lameduse-tertiary/70 hover:text-lameduse-tertiary/70",
   },
   "gradiant-1": {
     "solid": "transition duration-100 hover:opacity-80",
@@ -116,19 +116,19 @@ export const lameduseButtonColorHoverClasses: Record<LameduseColor, Record<Lamed
 
 export const lameduseLinkColorHoverClasses: Record<LameduseColor, Record<LameduseLinkStyle, string>> = {
   "primary": {
-    "solid": "transition duration-100 hover:bg-opacity-80",
-    "outline": "transition duration-100 hover:border-opacity-70 hover:text-opacity-70",
-    "text": "transition duration-100 hover:text-opacity-70",
+    "solid": "transition duration-100 hover:bg-lameduse-primary/80",
+    "outline": "transition duration-100 hover:border-lameduse-primary/70 hover:text-lameduse-primary/70",
+    "text": "transition duration-100 hover:text-lameduse-primary/70",
   },
   "secondary": {
-    "solid": "transition duration-100 hover:bg-opacity-80",
-    "outline": "transition duration-100 hover:border-opacity-70 hover:text-opacity-70",
-    "text": "transition duration-100 hover:text-opacity-70",
+    "solid": "transition duration-100 hover:bg-lameduse-secondary/80",
+    "outline": "transition duration-100 hover:border-lameduse-secondary/70 hover:text-lameduse-secondary/70",
+    "text": "transition duration-100 hover:text-lameduse-secondary/70",
   },
   "tertiary": {
-    "solid": "transition duration-100 hover:bg-opacity-80",
-    "outline": "transition duration-100 hover:border-opacity-70 hover:text-opacity-70",
-    "text": "transition duration-100 hover:text-opacity-70",
+    "solid": "transition duration-100 hover:bg-lameduse-tertiary/80",
+    "outline": "transition duration-100 hover:border-lameduse-tertiary/70 hover:text-lameduse-tertiary/70",
+    "text": "transition duration-100 hover:text-lameduse-tertiary/70",
   },
   "gradiant-1": {
     "solid": "transition duration-100 hover:opacity-80",

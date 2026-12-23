@@ -280,7 +280,7 @@ const TechnologyCTA = (props: CTAProps) => {
         </h3>
       )}
       {description && (
-        <p className="text-white/80 max-w-2xl mx-auto mb-8 text-base sm:text-lg relative z-10 leading-relaxed text-body">
+        <p className="text-white/80 max-w-2xl mx-auto mb-8 text-base sm:text-lg relative z-10 leading-relaxed sm:leading-7 text-body">
           {description}
         </p>
       )}

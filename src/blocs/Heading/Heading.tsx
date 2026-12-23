@@ -87,7 +87,7 @@ const Heading = (props: HeadingProps) => {
       className={`w-full relative ${color_class} ${containerHeightClass} flex flex-col items-center justify-center overflow-hidden `}
     >
       {props.image ? (
-        <NextImage src={props.image} alt={props.imagealt} height={dripExtraHeightPixel} width={2000} className={`absolute top-0 w-full object-cover filter blur-sm brightness ${dripExtraHeightClass}`} />
+        <NextImage src={props.image} alt={props.imagealt} height={dripExtraHeightPixel} width={2000} className={`absolute top-0 w-full object-cover filter blur-[4px] brightness ${dripExtraHeightClass}`} />
       ) : (
         props.bgEffect && props.bgEffect !== 'none' && (
           <InteractiveBg

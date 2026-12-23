@@ -52,13 +52,27 @@ const App = () => {
 
 ### Importing styles
 
-You can import the styles in your project by importing the css file.
+React 18 and 19 are supported, and so are Tailwind 3 and 4. Import one of the two stylesheets, never both.
+
+With Tailwind 3 (or without Tailwind), import the compiled styles:
 
 ```css
-
-@import 'lameduse-libs-ui-react/dist/styles/index.css';
-
+@import '@lameduse/lameduse-libs-ui-react/styles.css';
 ```
+
+With Tailwind 4, import the Tailwind entry after Tailwind. It holds the colors, fonts and base styles, and Tailwind
+generates the classes of the components:
+
+```css
+@import 'tailwindcss';
+@import '@lameduse/lameduse-libs-ui-react/tailwind4.css';
+```
+
+On Tailwind 4, `h1` to `h6` are bold by default. On Tailwind 3, a `@tailwind base` placed after `styles.css` removes that.
+
+In the components, only use classes that mean the same in both versions: `border-black/50` and not `border-opacity-50`,
+`blur-[4px]` and not `blur-sm`, an explicit value and not `shadow-sm` or `rounded-sm`. `test/tailwind4.test.ts` finds
+the classes that Tailwind 4 removed, not the ones whose size changed.
 
 ## Composants Interactifs & Magnétiques (Nouveautés)
 
