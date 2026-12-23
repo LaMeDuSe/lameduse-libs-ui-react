@@ -39,7 +39,7 @@
     "identity-obj-proxy": "^3.0.0",
     "jsdom": "^27.4.0",
     "next": "^16.1.5",
-    "postcss": "^8.4.47",
+    "postcss": "^8.5.23",
     "postcss-import": "^16.1.0",
     "postcss-loader": "^8.1.1",
     "react": "18.3.1",
