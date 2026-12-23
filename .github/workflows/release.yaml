@@ -40,23 +40,24 @@ jobs:
       - build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
-          node-version: 14
+          node-version: 26
       - name: Check out repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
         with:
           token: ${{ secrets.LAMEDUSE_TOKEN }}
+          fetch-depth: 0
 
       - name: Release project
-        uses: cycjimmy/semantic-release-action@v2
+        uses: cycjimmy/semantic-release-action@ad51787758d9654d5a75150a89a6fa9b3ccef95e # v8.1.4
         with:
-          semantic_version: 19.0.2
+          semantic_version: 25
           branch: main
           extra_plugins: |
-            @semantic-release/changelog
-            @semantic-release/git
-            @semantic-release/npm
+            @semantic-release/changelog@7
+            @semantic-release/git@11
+            @semantic-release/npm@13
         env:
           GITHUB_TOKEN: ${{ secrets.LAMEDUSE_TOKEN }}
           GIT_AUTHOR_NAME: ${{ secrets.LAMEDUSE_BOT_GIT_AUTHOR_NAME }}
