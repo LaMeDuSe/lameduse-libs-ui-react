@@ -1,5 +1,17 @@
 # LaMeDuSe Change Log
 
+# [2.29.0](https://github.com/LaMeDuSe/lameduse-libs-ui-react/compare/v2.28.0...v2.29.0) (2026-12-23)
+
+
+### Bug Fixes
+
+* keep dependencies and their subpaths external in the bundle ([764d698](https://github.com/LaMeDuSe/lameduse-libs-ui-react/commit/764d69858f40f593fcec12e3fb93bb32299e0f77))
+
+
+### Features
+
+* **styles:** support tailwind 4 next to tailwind 3 ([6cc77c9](https://github.com/LaMeDuSe/lameduse-libs-ui-react/commit/6cc77c9fc8beb5319b1fc39741a3240f9b7a5008))
+
 # [2.28.0](https://github.com/LaMeDuSe/lameduse-libs-ui-react/compare/v2.27.0...v2.28.0) (2026-06-18)
 
 
